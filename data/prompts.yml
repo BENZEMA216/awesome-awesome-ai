@@ -8,14 +8,14 @@
   - chatgpt
   - prompts
   - llm
-  stars: 178958
-  forks: 22788
-  last_updated: '2026-11-30'
-  last_commit: '2026-11-30'
+  stars: 179066
+  forks: 22789
+  last_updated: '2026-12-02'
+  last_commit: '2026-12-01'
   added_date: '2026-04-06'
   status: approved
   stars_growth_7d: 0
-  stars_prev_7d: 178853
+  stars_prev_7d: 178958
 - repo: ai-boost/awesome-prompts
   name: Awesome Prompts
   description: Curated list of awesome prompts for large language models
@@ -25,14 +25,14 @@
   - prompts
   - llm
   - prompt-engineering
-  stars: 9347
+  stars: 9365
   forks: 913
-  last_updated: '2026-11-30'
-  last_commit: '2026-11-30'
+  last_updated: '2026-12-02'
+  last_commit: '2026-12-01'
   added_date: '2026-04-06'
   status: approved
   stars_growth_7d: 0
-  stars_prev_7d: 9341
+  stars_prev_7d: 9347
 - repo: FonduAI/awesome-prompt-injection
   name: Awesome Prompt Injection
   description: A curated list of prompt injection techniques and defenses
@@ -42,9 +42,9 @@
   - prompt-injection
   - security
   - llm
-  stars: 742
-  forks: 169
-  last_updated: '2026-11-28'
+  stars: 745
+  forks: 170
+  last_updated: '2026-12-01'
   last_commit: '2026-09-11'
   added_date: '2026-04-06'
   status: approved
