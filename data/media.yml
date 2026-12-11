@@ -7,14 +7,14 @@
   - diffusion-models
   - generative-ai
   - image-generation
-  stars: 12386
+  stars: 12387
   forks: 1007
-  last_updated: '2026-12-09'
+  last_updated: '2026-12-10'
   last_commit: '2024-08-01'
   added_date: '2026-04-06'
   status: approved
   stars_growth_7d: 0
-  stars_prev_7d: 12385
+  stars_prev_7d: 12386
 - repo: filipecalegario/awesome-generative-ai
   name: Awesome Generative AI
   description: A curated list of Generative AI tools, works, models, and references
@@ -25,13 +25,13 @@
   - llm
   - image-generation
   stars: 3586
-  forks: 1043
+  forks: 1044
   last_updated: '2026-12-09'
   last_commit: '2025-12-18'
   added_date: '2026-04-06'
   status: approved
   stars_growth_7d: 0
-  stars_prev_7d: 3585
+  stars_prev_7d: 3586
 - repo: steven2358/awesome-generative-ai
   name: Awesome Generative AI
   description: A curated list of modern Generative AI projects and services
@@ -41,14 +41,14 @@
   - generative-ai
   - projects
   - services
-  stars: 12894
-  forks: 2891
-  last_updated: '2026-12-09'
+  stars: 12899
+  forks: 2893
+  last_updated: '2026-12-10'
   last_commit: '2026-11-20'
   added_date: '2026-04-06'
   status: approved
   stars_growth_7d: 0
-  stars_prev_7d: 12892
+  stars_prev_7d: 12894
 - repo: altryne/awesome-ai-art
   name: Awesome AI Art
   description: Curated list of AI art tools, guides, and resources
