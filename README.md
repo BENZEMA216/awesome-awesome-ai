@@ -63,6 +63,7 @@
 | [**Awesome** MCP Servers](https://github.com/punkpeye/awesome-mcp-servers) | [punkpeye](https://github.com/punkpeye) | A curated list of awesome Model Context Protocol servers | 99,396 | `mcp` `model-context-protocol` `servers` |
 | [**Awesome** MCP Servers](https://github.com/appcypher/awesome-mcp-servers) | [appcypher](https://github.com/appcypher) | Curated list of MCP server implementations | 5,862 | `mcp` `model-context-protocol` `servers` |
 | [**Awesome** MCP Servers](https://github.com/wong2/awesome-mcp-servers) | [wong2](https://github.com/wong2) | A curated list of MCP servers | 4,435 | `mcp` `model-context-protocol` `servers` |
+| [ReMynd](https://remyndai.com) | - | Local photographic memory for your Mac and your AI agents. | - | Productivity |
 
 
 ## Agent Frameworks & Lists
