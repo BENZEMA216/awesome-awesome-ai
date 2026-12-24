@@ -8,14 +8,14 @@
   - machine-learning
   - frameworks
   - libraries
-  stars: 75035
-  forks: 15731
-  last_updated: '2026-12-23'
-  last_commit: '2026-12-22'
+  stars: 75033
+  forks: 15728
+  last_updated: '2026-12-24'
+  last_commit: '2026-12-23'
   added_date: '2026-04-06'
   status: approved
   stars_growth_7d: 0
-  stars_prev_7d: 75037
+  stars_prev_7d: 75035
 - repo: owainlewis/awesome-artificial-intelligence
   name: Awesome Artificial Intelligence
   description: A curated list of AI courses, books, video lectures and papers
@@ -26,14 +26,14 @@
   - courses
   - books
   - resources
-  stars: 16983
-  forks: 2589
-  last_updated: '2026-12-23'
+  stars: 16987
+  forks: 2591
+  last_updated: '2026-12-24'
   last_commit: '2026-08-15'
   added_date: '2026-04-06'
   status: approved
   stars_growth_7d: 0
-  stars_prev_7d: 16982
+  stars_prev_7d: 16983
 - repo: amusi/awesome-ai-awesomeness
   name: Awesome AI Awesomeness
   description: A curated list of awesome AI awesomeness
