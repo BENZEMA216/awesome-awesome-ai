@@ -7,14 +7,14 @@
   - ai-agents
   - autonomous
   - llm
-  stars: 31472
-  forks: 4225
-  last_updated: '2026-12-24'
+  stars: 31487
+  forks: 4236
+  last_updated: '2026-12-25'
   last_commit: '2026-12-05'
   added_date: '2026-04-06'
   status: approved
   stars_growth_7d: 0
-  stars_prev_7d: 31462
+  stars_prev_7d: 31472
 - repo: kyrolabs/awesome-langchain
   name: Awesome LangChain
   description: Awesome list of tools and projects with the amazing LangChain framework
@@ -24,14 +24,14 @@
   - langchain
   - llm
   - agents
-  stars: 9624
-  forks: 1039
-  last_updated: '2026-12-24'
+  stars: 9625
+  forks: 1043
+  last_updated: '2026-12-25'
   last_commit: '2026-12-23'
   added_date: '2026-04-06'
   status: approved
   stars_growth_7d: 0
-  stars_prev_7d: 9622
+  stars_prev_7d: 9624
 - repo: kaushikb11/awesome-llm-agents
   name: Awesome LLM Agents
   description: A curated list of awesome LLM agents
@@ -41,9 +41,9 @@
   - llm
   - agents
   - ai
-  stars: 1640
-  forks: 436
-  last_updated: '2026-12-23'
+  stars: 1641
+  forks: 437
+  last_updated: '2026-12-25'
   last_commit: '2026-12-20'
   added_date: '2026-04-06'
   status: approved
@@ -58,11 +58,11 @@
   - ai-agents
   - autonomous
   - llm
-  stars: 3123
-  forks: 873
-  last_updated: '2026-12-24'
-  last_commit: '2026-12-24'
+  stars: 3125
+  forks: 881
+  last_updated: '2026-12-25'
+  last_commit: '2026-12-25'
   added_date: '2026-04-06'
   status: approved
   stars_growth_7d: 0
-  stars_prev_7d: 3121
+  stars_prev_7d: 3123
