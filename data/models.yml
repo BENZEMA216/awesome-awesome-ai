@@ -7,9 +7,9 @@
   - llm
   - large-language-models
   - resources
-  stars: 27575
-  forks: 2836
-  last_updated: '2026-12-26'
+  stars: 27576
+  forks: 2839
+  last_updated: '2026-12-27'
   last_commit: '2025-07-31'
   added_date: '2026-04-06'
   status: approved
@@ -25,7 +25,7 @@
   - rag
   - retrieval-augmented-generation
   stars: 1378
-  forks: 142
+  forks: 145
   last_updated: '2026-12-23'
   last_commit: '2026-12-26'
   added_date: '2026-04-06'
