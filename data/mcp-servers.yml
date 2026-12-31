@@ -7,14 +7,14 @@
   - mcp
   - model-context-protocol
   - servers
-  stars: 99750
-  forks: 24406
-  last_updated: '2026-12-30'
+  stars: 99787
+  forks: 24512
+  last_updated: '2026-12-31'
   last_commit: '2026-12-29'
   added_date: '2026-04-06'
   status: approved
   stars_growth_7d: 0
-  stars_prev_7d: 99717
+  stars_prev_7d: 99750
 - repo: wong2/awesome-mcp-servers
   name: Awesome MCP Servers
   description: A curated list of MCP servers
@@ -24,9 +24,9 @@
   - mcp
   - model-context-protocol
   - servers
-  stars: 4438
-  forks: 2888
-  last_updated: '2026-12-30'
+  stars: 4439
+  forks: 2906
+  last_updated: '2026-12-31'
   last_commit: '2026-07-13'
   added_date: '2026-04-06'
   status: approved
@@ -41,11 +41,11 @@
   - mcp
   - model-context-protocol
   - servers
-  stars: 5871
-  forks: 3659
-  last_updated: '2026-12-30'
+  stars: 5873
+  forks: 3678
+  last_updated: '2026-12-31'
   last_commit: '2026-05-06'
   added_date: '2026-04-06'
   status: approved
   stars_growth_7d: 0
-  stars_prev_7d: 5872
+  stars_prev_7d: 5871
